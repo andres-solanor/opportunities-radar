@@ -1,0 +1,773 @@
+{
+  "dataset": "jbjy-vk9h",
+  "desde": "2025-12-05",
+  "valor_min": 50000000,
+  "tipos_contrato": [
+    "Obra",
+    "Suministros",
+    "Compraventa",
+    "Interventoría",
+    "Consultoría"
+  ],
+  "modalidades": [
+    {
+      "modalidad": "Selección abreviada subasta inversa",
+      "persona_natural": 828,
+      "juridica": 4821,
+      "sin_dato": 148,
+      "valor": 4629417640176.95,
+      "top": [
+        {
+          "nombre": "Deicy Bravo Jojoa",
+          "contratos": 55,
+          "valor": 27574443258.78,
+          "persona_natural": true
+        },
+        {
+          "nombre": "GESCOM SAS",
+          "contratos": 38,
+          "valor": 6645123408.47,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ARHO SOLUCIONES S.A.S",
+          "contratos": 26,
+          "valor": 14393683885.41,
+          "persona_natural": false
+        },
+        {
+          "nombre": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+          "contratos": 25,
+          "valor": 45938574850.05,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CEMINSUMOS SAS",
+          "contratos": 24,
+          "valor": 9954829647.04,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Intercomercial Medica",
+          "contratos": 23,
+          "valor": 9045658648.09,
+          "persona_natural": false
+        },
+        {
+          "nombre": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+          "contratos": 21,
+          "valor": 19120247470.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "FANALCA S.A.S.",
+          "contratos": 21,
+          "valor": 18929819809.65,
+          "persona_natural": false
+        },
+        {
+          "nombre": "DIANA GIOVANNA YEPES RUBIO",
+          "contratos": 20,
+          "valor": 19246397782.9,
+          "persona_natural": true
+        },
+        {
+          "nombre": "HARDWARE ASESORIAS SOFTWARE LTDA",
+          "contratos": 19,
+          "valor": 17602797289.69,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Mínima cuantía",
+      "persona_natural": 1056,
+      "juridica": 4453,
+      "sin_dato": 82,
+      "valor": 504204151420521.7,
+      "top": [
+        {
+          "nombre": "JAIRO OSORIO CABALLERO",
+          "contratos": 23,
+          "valor": 2393983041.4,
+          "persona_natural": true
+        },
+        {
+          "nombre": "SUPRISA S.A.S",
+          "contratos": 22,
+          "valor": 2417540812.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CEMINSUMOS SAS",
+          "contratos": 19,
+          "valor": 1923717988.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONVIL SOLUCIONES S.A.S",
+          "contratos": 19,
+          "valor": 1858287185.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+          "contratos": 18,
+          "valor": 1598369710.07,
+          "persona_natural": false
+        },
+        {
+          "nombre": "DISTRACOM S.A.",
+          "contratos": 18,
+          "valor": 1571621827.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Deicy Bravo Jojoa",
+          "contratos": 17,
+          "valor": 1444821755.2,
+          "persona_natural": true
+        },
+        {
+          "nombre": "GRUPO EMPRESARIAL VID SAS",
+          "contratos": 16,
+          "valor": 1296829668.41,
+          "persona_natural": false
+        },
+        {
+          "nombre": "PLUXEE COLOMBIA S.A.S.",
+          "contratos": 16,
+          "valor": 1285657912.8,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Intercomercial Medica",
+          "contratos": 15,
+          "valor": 1513495397.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "persona_natural": 550,
+      "juridica": 3490,
+      "sin_dato": 254,
+      "valor": 1966190382095.8801,
+      "top": [
+        {
+          "nombre": "GRUPO RAMIREZ Y COMPAÑIA SAS",
+          "contratos": 11,
+          "valor": 2407504284.87,
+          "persona_natural": false
+        },
+        {
+          "nombre": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+          "contratos": 11,
+          "valor": 2013317577.2,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+          "contratos": 11,
+          "valor": 1898424031.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "INVECOR2",
+          "contratos": 9,
+          "valor": 4720652224.1,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Inversion Comercial y Servicios S.A.S.",
+          "contratos": 9,
+          "valor": 2303814760.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ALAMO CONSTRUCTORES SAS",
+          "contratos": 9,
+          "valor": 1310988257.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "NETWORK & ACCESORIES SAS",
+          "contratos": 8,
+          "valor": 4809776461.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Avántika Colombia S.A.S",
+          "contratos": 8,
+          "valor": 3451675430.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "C.I. MORASU SAS",
+          "contratos": 8,
+          "valor": 1465891470.13,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ROTOFIBRA SAS",
+          "contratos": 7,
+          "valor": 8452488166.24,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Contratación régimen especial",
+      "persona_natural": 320,
+      "juridica": 2056,
+      "sin_dato": 26,
+      "valor": 1769051000906.8198,
+      "top": [
+        {
+          "nombre": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+          "contratos": 33,
+          "valor": 20954724121.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "INVERSIONES TECNOMEDICA DE COLOMBIA SAS",
+          "contratos": 17,
+          "valor": 9891663584.2,
+          "persona_natural": false
+        },
+        {
+          "nombre": "COODESTOL",
+          "contratos": 17,
+          "valor": 6973104810.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MEDICOX LTDA",
+          "contratos": 16,
+          "valor": 1872982536.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "JEZA SOLUCIONES EMPRESARIALES SAS",
+          "contratos": 15,
+          "valor": 21042591660.91,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Rafael Antonio Salamanca",
+          "contratos": 15,
+          "valor": 4864351656.0,
+          "persona_natural": true
+        },
+        {
+          "nombre": "FUNDACION WR TEJIDO SOCIAL",
+          "contratos": 15,
+          "valor": 4411785804.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "SOLUCIONES MEDICAS DEL NORTE SAS",
+          "contratos": 14,
+          "valor": 19741004110.46,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MESSER COLOMBIA S.A.",
+          "contratos": 14,
+          "valor": 3941206405.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "GLOBALBUSINESS IMPORTACIONES Y SUMINISTROS S.A.S",
+          "contratos": 13,
+          "valor": 1736028995.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Concurso de méritos abierto",
+      "persona_natural": 164,
+      "juridica": 1579,
+      "sin_dato": 499,
+      "valor": 3469478535289.77,
+      "top": [
+        {
+          "nombre": "R&MCONSTRUCCIONES E INTERVENTORIAS S.A.S",
+          "contratos": 9,
+          "valor": 3856779810.67,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ALIANZA INTEGRAL DE PROYECTOS SAS BIC",
+          "contratos": 8,
+          "valor": 7453463471.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "LITORAL CONSULTING SAS",
+          "contratos": 8,
+          "valor": 2799397791.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CENTRO NACIONAL DE CONSULTORÍA S.A.",
+          "contratos": 7,
+          "valor": 8193384739.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO INTERVENTORIA SOLAR OXI 2025",
+          "contratos": 7,
+          "valor": 6908851306.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "BYD MULTIPROYECTOS SAS",
+          "contratos": 7,
+          "valor": 1172056304.48,
+          "persona_natural": false
+        },
+        {
+          "nombre": "UMBRELLA INTERNATIONAL S.A.S",
+          "contratos": 7,
+          "valor": 687510439.54,
+          "persona_natural": false
+        },
+        {
+          "nombre": "SCAIPROYEKTA S.A.S. BIC",
+          "contratos": 6,
+          "valor": 3929567668.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "SECOB SAS",
+          "contratos": 6,
+          "valor": 1914636055.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ROBLE INGENIERÍA S.A.S.",
+          "contratos": 6,
+          "valor": 1571783380.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Contratación directa",
+      "persona_natural": 170,
+      "juridica": 1647,
+      "sin_dato": 20,
+      "valor": 2955880829741.26,
+      "top": [
+        {
+          "nombre": "Empresa Autonoma de El Peñol",
+          "contratos": 21,
+          "valor": 9270484494.05,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
+          "contratos": 17,
+          "valor": 9686969256.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO TERRITORIAL DE DON MATIAS",
+          "contratos": 13,
+          "valor": 9982252118.19,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EDUNA (PROVEEDOR)",
+          "contratos": 11,
+          "valor": 6403636291.75,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MUNICIPIO DE TOCAIMA",
+          "contratos": 11,
+          "valor": 1350000000.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Esri Colombia S.A.S",
+          "contratos": 10,
+          "valor": 1680511449.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "AQUALAB SAS",
+          "contratos": 9,
+          "valor": 4466613432.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO SOSTENIBLE DEL MUNICIPIO DE LA UNION",
+          "contratos": 7,
+          "valor": 4190527802.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ORACLE COLOMBIA LTDA",
+          "contratos": 7,
+          "valor": 3057028679.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "ALCALDIA MUNICIPAL DE EL COLEGIO",
+          "contratos": 7,
+          "valor": 1040000000.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Licitación pública Obra Publica",
+      "persona_natural": 38,
+      "juridica": 800,
+      "sin_dato": 586,
+      "valor": 24120185118832.758,
+      "top": [
+        {
+          "nombre": "AASING SAS",
+          "contratos": 5,
+          "valor": 5434554128.11,
+          "persona_natural": false
+        },
+        {
+          "nombre": "FAENA GO",
+          "contratos": 4,
+          "valor": 35668653786.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "G&P INCO SAS",
+          "contratos": 4,
+          "valor": 13344521036.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Altair Tecnik S.A.S.",
+          "contratos": 4,
+          "valor": 11877815339.15,
+          "persona_natural": false
+        },
+        {
+          "nombre": "REDEX SAS",
+          "contratos": 4,
+          "valor": 11703787321.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "GMZ CONSTRUCTORES SAS",
+          "contratos": 4,
+          "valor": 8869207093.09,
+          "persona_natural": false
+        },
+        {
+          "nombre": "PRODIAC LTDA",
+          "contratos": 4,
+          "valor": 6115779623.29,
+          "persona_natural": false
+        },
+        {
+          "nombre": "persona natural",
+          "contratos": 4,
+          "valor": 4370298747.27,
+          "persona_natural": true
+        },
+        {
+          "nombre": "Techne SAS",
+          "contratos": 4,
+          "valor": 1880611238.07,
+          "persona_natural": false
+        },
+        {
+          "nombre": "URBACON SAS",
+          "contratos": 3,
+          "valor": 89047867668.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Contratación régimen especial (con ofertas)",
+      "persona_natural": 91,
+      "juridica": 904,
+      "sin_dato": 159,
+      "valor": 4327799774021.46,
+      "top": [
+        {
+          "nombre": "DISTRIBUIDORA COLOMBIANA DE MEDICAMENTOS Y TECNOLOGIAS EN SALUD S.A.S. BIC - DISCOLMETS S.A.S. BIC",
+          "contratos": 12,
+          "valor": 22654747346.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Raizing S.A.S",
+          "contratos": 8,
+          "valor": 6912529199.92,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Alfa AM",
+          "contratos": 8,
+          "valor": 2895847472.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "JEZA SOLUCIONES EMPRESARIALES SAS",
+          "contratos": 7,
+          "valor": 10031353479.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "POLIMEDIC´S FARMACÉUTICA S.A.S",
+          "contratos": 6,
+          "valor": 9867221515.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "LM INSTRUMENTS S.A.",
+          "contratos": 6,
+          "valor": 6527088674.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CALDAS MEDICAS SAS",
+          "contratos": 6,
+          "valor": 5449506005.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MEDICOX LTDA",
+          "contratos": 6,
+          "valor": 5377568072.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Rafael Antonio Salamanca",
+          "contratos": 6,
+          "valor": 4780267218.0,
+          "persona_natural": true
+        },
+        {
+          "nombre": "CARROCERÍAS INNOVA SAS",
+          "contratos": 6,
+          "valor": 3517409740.0,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Contratación Directa (con ofertas)",
+      "persona_natural": 13,
+      "juridica": 512,
+      "sin_dato": 13,
+      "valor": 2964620990916.54,
+      "top": [
+        {
+          "nombre": "AIR-E S.A.S. E.S.P.",
+          "contratos": 24,
+          "valor": 97116824022.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "PRORSUM SOLUCIONES SAS ZOMAC",
+          "contratos": 10,
+          "valor": 4830778126.81,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO TERRITORIAL DE PUERTO TRIUNFO",
+          "contratos": 9,
+          "valor": 7156983224.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+          "contratos": 9,
+          "valor": 4487233953.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "AQUALAB SAS",
+          "contratos": 8,
+          "valor": 1882697039.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EDURHA CAREPA - PROVEEDOR",
+          "contratos": 7,
+          "valor": 5091368630.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "EMPRESA DE DESARROLLO TERRITORIAL DE DON MATIAS",
+          "contratos": 6,
+          "valor": 4184454082.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MEDTRONIC COLOMBIA S.A. **",
+          "contratos": 6,
+          "valor": 1402616226.64,
+          "persona_natural": false
+        },
+        {
+          "nombre": "INDUSTRIA MILITAR",
+          "contratos": 5,
+          "valor": 29681479729.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Branch Of Microsoft Colombia Inc",
+          "contratos": 5,
+          "valor": 13525285655.4,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Licitación pública",
+      "persona_natural": 9,
+      "juridica": 280,
+      "sin_dato": 45,
+      "valor": 1988494893623.78,
+      "top": [
+        {
+          "nombre": "UNIPCOL",
+          "contratos": 5,
+          "valor": 11276868460.5,
+          "persona_natural": false
+        },
+        {
+          "nombre": "FUPADESO",
+          "contratos": 3,
+          "valor": 65864555520.48,
+          "persona_natural": false
+        },
+        {
+          "nombre": "DESARROLLO E INTEGRACION DE TECNOLOGIA Y COMUNICACIONES SAS - DEINTEKO SAS",
+          "contratos": 3,
+          "valor": 15363591475.99,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CORPORACIÓN HACIA UN ORIENTE MEJOR",
+          "contratos": 3,
+          "valor": 4838876803.16,
+          "persona_natural": false
+        },
+        {
+          "nombre": "GECOLSA",
+          "contratos": 3,
+          "valor": 4518200000.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Laboratorios Retina S.A.S",
+          "contratos": 3,
+          "valor": 3189418488.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "DELTA PLUS COLOMBIA S A S",
+          "contratos": 3,
+          "valor": 2508394420.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "UNION TEMPORAL ATLANTIC",
+          "contratos": 2,
+          "valor": 48545474236.21,
+          "persona_natural": false
+        },
+        {
+          "nombre": "Frescampo S.A.S",
+          "contratos": 2,
+          "valor": 24064200264.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "PRODUCTORA DE ALIMENTOS PA S.A.S.",
+          "contratos": 2,
+          "valor": 19582059610.8,
+          "persona_natural": false
+        }
+      ]
+    },
+    {
+      "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+      "persona_natural": 1,
+      "juridica": 21,
+      "sin_dato": 10,
+      "valor": 222321864093.89,
+      "top": [
+        {
+          "nombre": "CONSORCIO PROTECCION CARTAGENA",
+          "contratos": 1,
+          "valor": 164863227272.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO HAMSA",
+          "contratos": 1,
+          "valor": 10419476467.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "UT OPTIMIZACION AC SILOS 2026",
+          "contratos": 1,
+          "valor": 6980973988.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "BIOELECTRIC INGENIEROS S.A.S",
+          "contratos": 1,
+          "valor": 4154990902.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "U.T. AGUA POTABLE PARA LA COMUNIDAD INDIGENA DE MOCAGUA",
+          "contratos": 1,
+          "valor": 3638965652.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO CASA MUJER FUNZA 2026",
+          "contratos": 1,
+          "valor": 3634394007.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO TEKTÓN",
+          "contratos": 1,
+          "valor": 2988632321.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO LUMEN FIDEI",
+          "contratos": 1,
+          "valor": 2225223401.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "MARITIMA DEL CARIBE S.A.S",
+          "contratos": 1,
+          "valor": 1984325698.0,
+          "persona_natural": false
+        },
+        {
+          "nombre": "CONSORCIO CONVIVENCIA ARGENTINA HHA",
+          "contratos": 1,
+          "valor": 1914827981.0,
+          "persona_natural": false
+        }
+      ]
+    }
+  ]
+}

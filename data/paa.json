@@ -1,0 +1,2411 @@
+[
+  {
+    "id": "MarketplaceCO1750632147",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "REALIZAR LA GESTION VIAL INTEGRAL; CONSERVACION; MANTENIMIENTO RUTINARIO Y PERIODICO; REHABILITACION Y OPERACION DE LA INFRAESTRUCTURA VIAL Y SUS ESTRUCTURAS ASOCIADAS; INCLUYENDO TUNELES; PUENTES Y VIADUCTOS; EN LOS CORREDORES ESTRATEGICOS CALARCA - CAJAMARCA (RUTA 4003A) Y ARMENIA - LA LINEA (RUTA 4003); A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; CON EL FIN DE PRESERVAR SUS CONDICIONES DE TRANSITABILIDAD; SEGURIDAD VIAL; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 440000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755988372",
+    "entidad": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+    "nit_entidad": "800223337",
+    "descripcion": "CONSTRUCCION; DEMOLICION; AMPLIACION Y ADECUACIONES FISICAS PARA LA MODERNIZACION DEL ESTADIO ATANASIO GIRARDOT Y SU AREA DE INFLUENCIA UBICADO EN EL DISTRITO ESPECIAL DE CIENCIA; TECNOLOGIA E INNOVACION DE MEDELLIN CONSECUTIVO PAA 4833",
+    "valor": 319975722265.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "72121408"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "IA 24 DE 2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223481&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": "132"
+  },
+  {
+    "id": "MarketplaceCO1750632124",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "GESTION; OPERACION; REHABILITACION Y MANTENIMIENTO INTEGRAL DE LOS CORREDORES VIALES ESTRATEGICOS DE LA RUTA NACIONAL 50; EN LA TRANSVERSAL LAS ANIMAS - BOGOTA; EN EL TRAMO 5007; SECTOR PUENTE LUIS IGNACIO ANDRADE EN HONDA (VARIANTE HONDA - PUERTO BOGOTA) Y EN EL TRAMO 5008; SECTOR HONDA - VILLETA; ASI COMO EN LA TRANSVERSAL MEDELLIN - BOGOTA; EN EL TRAMO 5008B; EN LOS SECTORES EL KORAN - GUADUAS Y SAN MIGUEL - TUNEL 8; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL",
+    "valor": 285338000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755886823",
+    "entidad": "ALCALDIA MUNICIPAL DE CHIA",
+    "nit_entidad": "899999172",
+    "descripcion": "REALIZAR LA CONSTRUCCION Y EL MEJORAMIENTO DE LOS TRAMOS VIALES URBANOS Y RURALES DEL MUNICIPIO DE CHIA INCLUIDAS LAS ACTIVIDADES Y OBRAS COMPLEMENTARIAS REQUERIDAS PARA SU FUNCIONAMIENTO",
+    "valor": 260000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141000",
+      "72141500",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632141",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "MANTENIMIENTO; REHABILITACION Y ATENCION DE EMERGENCIAS DEL CORREDOR VIAL ESTRATEGICO DUITAMA - PAMPLONA; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 193200000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1700205034",
+    "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
+    "nit_entidad": "800093816",
+    "descripcion": "GPEI-001GESTIONAR LA ADQUISICION DE INMUEBLES PARA LA RAMA JUDICIAL",
+    "valor": 145086727585.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "72121100",
+      "72121400",
+      "81101500",
+      "80101600",
+      "80131500",
+      "80111700"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1748622792",
+    "entidad": "HOSPITAL DEPARTAMENTAL DE VILLAVICENCIO ESE",
+    "nit_entidad": "892000501",
+    "descripcion": "CONTRATACION DE SERVICIOS PARA LA COMUNIDAD ; SOCIALES Y PERSONALES- CPS ASISTENCIAL",
+    "valor": 128500319840.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "76111500",
+      "80111600",
+      "81101500",
+      "84111500",
+      "84111600",
+      "84121700"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": "CPS 1633-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11090075&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1739479537",
+    "entidad": "SECRETARIA DE EDUCACION DE CALI",
+    "nit_entidad": "890399011",
+    "descripcion": "CONTRATAR EL SUMINISTRO DE COMPLEMENTO ALIMENTARIO PARA EL PROGRAMA DE ALIMENTACION ESCOLAR - PAE DURANTE EL CALENDARIO ESCOLAR Y EN LA JORNADA ACADEMICA DE LOS NIÑOS; NIÑAS; ADOLESCENTES Y JOVENES MATRICULADOS EN LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL DISTRITO ESPECIAL DE SANTIAGO DE CALI LO ANTERIOR EN DESARROLLO DEL PROYECTO: FORTALECIMIENTO DEL PROGRAMA DE ALIMENTACION ESCOLAR PARA LOS ESTUDIANTES DE LAS IEO DE SANTIAGO DE CALI BP-26005485 VIGENCIA 2027",
+    "valor": 121515820800.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "120 día(s)",
+    "origen_recursos": "Sistema General de Participaciones",
+    "unspsc": [
+      "50192600",
+      "50192700",
+      "50193000",
+      "90101500",
+      "90101600",
+      "90101800"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      },
+      {
+        "id": "eventos_logistica_viveres",
+        "name": "Eventos, Logística & Víveres"
+      }
+    ],
+    "proceso_relacionado": "4143.010.32.1858-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1752572037",
+    "entidad": "MUNICIPIO DE RIONEGRO",
+    "nit_entidad": "890907317",
+    "descripcion": "FORTALECIMIENTO DEL HOSPITAL SAN JUAN DE DIOS ESE RIONEGRO;PARA LA CONSTRUCCION DE LA NUEVA INFRAESTRUCTURA FISICA CON EL PROPOSITO DE MEJORAR LA OPORTUNIDAD; ACCESIBILIDAD Y CALIDAD EN LA PRESTACION DE LOS SERVICIOS DE SALUD",
+    "valor": 121028180715.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72121403",
+      "81101500",
+      "85101500",
+      "95122000"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632139",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "MANTENIMIENTO; REHABILITACION Y ATENCION DE EMERGENCIAS DEL CORREDOR VIAL ESTRATEGICO REMOLINOS - RIOSUCIO - SUPIA; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 110400000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600",
+      "92101900"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753246177",
+    "entidad": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE BOGOTÁ - E.S.P.",
+    "nit_entidad": "899999094",
+    "descripcion": "I509-INTERVENTORIA TECNICA; ECONOMICA; FINANCIERA; CONTABLE; JURIDICA; SOCIAL; PREDIAL; AMBIENTAL; ADMINISTRATIVA; DE SEGUROS Y DE RIESGOS AL CONTRATO DE CONCESION QUE TENDRA POR OBJETO CONTRATAR TODAS LAS ACTIVIDADES NECESARIAS PARA LA FINANCIACION; LA ELABORACION Y ENTREGA DE LOS ESTUDIOS Y DISEÑOS; Y LA EJECUCION DE LAS UNIDADES DE EJECUCION; ASI COMO LA GESTION SOCIAL Y AMBIENTAL; LA PUESTA EN MARCHA; LA ESTABILIZACION; LA REVERSION PARCIAL; LA OPERACION; EL MANTENIMIENTO Y LA REVERSION DE LA PLA",
+    "valor": 109360209059.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "228 Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "80101600",
+      "81101500"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755220785",
+    "entidad": "GOBERNACIÓN DE BOLÍVAR//",
+    "nit_entidad": "890480059",
+    "descripcion": "IMPLEMENTACION DEL PROGRAMA DE ALIMENTACION ESCOLAR PAE 2027 BOLIVAR",
+    "valor": 107416558080.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "85151600",
+      "85151700",
+      "90101600",
+      "90101800"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755220787",
+    "entidad": "GOBERNACIÓN DE BOLÍVAR//",
+    "nit_entidad": "890480059",
+    "descripcion": "CONSTRUCCION DE LA VIA DE INTERCONEXION ENTRE EL CORREGIMIENTO DE PASACABALLOS Y LA VARIANTE MAMONAL-GAMBOTE; EN EL MUNICIPIO DE TURBANA; DEPARTAMENTO DE BOLIVAR",
+    "valor": 105799605679.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos de credito",
+    "unspsc": [
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LIC-SI-015-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11303973&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632150",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "MANTENIMIENTO; REHABILITACION Y ATENCION DE OBRAS DE EMERGENCIA DE LA CARRETERA ALTAMIRA - FLORENCIA; EN LOS DEPARTAMENTOS DE HUILA Y CAQUETA; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y SEGURIDAD VIAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 101200000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755745660",
+    "entidad": "UNAD",
+    "nit_entidad": "860512780",
+    "descripcion": "ADQUIRIR EQUIPOS DE LABORATORIO; SOFTWARE ACADEMICO; INSUMOS; MATERIALES Y SUMINISTROS PARA EL FUNCIONAMIENTO Y FORTALECIMIENTO DE LOS PROCESOS MISIONALES DE FORMACION; INVESTIGACION; INNOVACION Y EMPRENDIMIENTO DE LAS ESCUELAS; VICERRECTORIAS; UNIDADES ACADEMICAS Y REDES FUNCIONALES DE LA VIMEP; DE CONFORMIDAD CON LAS ESPECIFICACIONES TECNICAS ESTABLECIDAS EN EL ANEXO DENOMINADO 'MATRIZ DE REQUERIMIENTOS DE EQUIPOS VIGENCIA 2026",
+    "valor": 97815929824.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "11121502",
+      "13111057",
+      "14111510",
+      "23153417",
+      "23181507",
+      "23211102"
+    ],
+    "sectores": [
+      {
+        "id": "energia_solar_alumbrado",
+        "name": "Energía Solar & Alumbrado Público"
+      },
+      {
+        "id": "horeca_industrial",
+        "name": "HORECA & Maquinaria Gastronómica"
+      },
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      },
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      },
+      {
+        "id": "dotacion_mobiliario",
+        "name": "Dotación, Uniformes & Mobiliario"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753246174",
+    "entidad": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE BOGOTÁ - E.S.P.",
+    "nit_entidad": "899999094",
+    "descripcion": "I506-INTERVENTORIA TECNICA; ECONOMICA; FINANCIERA; CONTABLE; JURIDICA; SOCIAL; PREDIAL; AMBIENTAL; ADMINISTRATIVA; DE SEGUROS Y DE RIESGOS AL CONTRATO DE CONCESION QUE TENDRA POR OBJETO CONTRATAR TODAS LAS ACTIVIDADES NECESARIAS PARA LA FINANCIACION; LA ELABORACION Y ENTREGA DE LOS ESTUDIOS Y DISEÑOS; Y LA EJECUCION DE LAS UNIDADES DE EJECUCION; ASI COMO LA GESTION SOCIAL Y AMBIENTAL; LA PUESTA EN MARCHA; LA ESTABILIZACION; LA REVERSION PARCIAL; LA OPERACION; EL MANTENIMIENTO Y LA REVERSION DE LA PLA",
+    "valor": 82054555588.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "228 Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "80101600",
+      "81101500"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755598043",
+    "entidad": "GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+    "nit_entidad": "892399999",
+    "descripcion": "MEJORAMIENTO DE LA INFRAESTRUCTURA VIAL EN DIFERENTES MUNICIPIOS DEL DEPARTAMENTO DEL CESAR",
+    "valor": 81993622600.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "No Especificado",
+    "origen_recursos": "Regalias",
+    "unspsc": [
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LOP-SIN-0009-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11274995&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632145",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "MANTENIMIENTO Y REHABILITACION DE LOS CORREDORES VIALES ESTRATEGICOS DE LA TRANSVERSAL CORREDOR FRONTERIZO DEL ORIENTE COLOMBIANO RN6605 Y RN6606; Y LA TRONCAL VILLAGARZON - SARAVENA RN6515; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 78292000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632120",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "MANTENIMIENTO Y REHABILITACION DE LAS VIAS 6515 LA CABUYA - SARAVENA; 6605 TAME - COROCORO Y 6606 COROCORO - ARAUCA DE LA RED VIAL NACIONAL; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; LOCALIZADOS EN EL DEPARTAMENTO DE ARAUCA; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD; SEGURIDAD VIAL Y CONECTIVIDAD REGIONAL Y NACIONAL",
+    "valor": 78292000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "72141600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1747505930",
+    "entidad": "GOBERNACION DEL CAQUETA**",
+    "nit_entidad": "800091594",
+    "descripcion": "CONTRATAR LA PRESTACION DEL SERVICIO DE ALIMENTACION ESCOLAR MEDIANTE EL SUMINISTRO DE COMPLEMENTOS ALIMENTARIOS A LOS NIÑOS; NIÑAS; ADOLESCENTES Y JOVENES REGISTRADOS EN EL SISTEMA INTEGRADO DE MATRICULA - SIMAT EN LAS SEDES EDUCATIVAS OFICIALES; URBANAS Y RURALES; DE LOS QUINCE (15) MUNICIPIOS NO CERTIFICADOS DEL DEPARTAMENTO DEL CAQUETA PARA LA VIGENCIA 2027",
+    "valor": 63868222690.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "50193000",
+      "90101500",
+      "90101600",
+      "90101801",
+      "85151600",
+      "93131600"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      },
+      {
+        "id": "eventos_logistica_viveres",
+        "name": "Eventos, Logística & Víveres"
+      }
+    ],
+    "proceso_relacionado": "DC-ED-LP-013-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11243278&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1657469570",
+    "entidad": "ESE HOSPITAL MANUEL URIBE ANGEL",
+    "nit_entidad": "890906347",
+    "descripcion": "PRODUCTOS FARMACEUTICOS",
+    "valor": 61528718700.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "51101500",
+      "51101600",
+      "51101700",
+      "51101800",
+      "51101900",
+      "51102000"
+    ],
+    "sectores": [
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755858172",
+    "entidad": "GOBERNACION DEL MAGDALENA",
+    "nit_entidad": "800103920",
+    "descripcion": "ANUAR ESFUERZOS TECNICOS; ADMINISTRATIVOS Y FINANCIEROS ENTRE EL DEPARTAMENTO DEL MAGDALENA Y EL MUNICIPIO DE PIJIÑO DEL CARMEN; EN CUMPLIMIENTO DE LA PROVIDENCIA JUDICIAL DE FECHA 6 DE JULIO DE 2026; PROFERIDA POR EL JUZGADO UNICO PENAL DEL CIRCUITO DE EL BANCO; MAGDLENA; PARA MITIGAR LA PROBLEMATICA SANITARIA AMBIENTAL GENERADA POR LA PRESENCIA DE MURCIELAGOS EN LA INSTITUCION EDUCATIVA DEPARTAMENTAL PIJIÑO DEL CARMEN; MEDIANTE ACTIVIDADES DE AHUYENTAMIENTO E INSTALACION DE MALLA METALICA GALVANIZADA - CDP 2609",
+    "valor": 60356795000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "30111903",
+      "30152001",
+      "72102100",
+      "76101500"
+    ],
+    "sectores": [
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754780285",
+    "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
+    "nit_entidad": "800093816",
+    "descripcion": "GPEI-012-01CONTRATAR LAS OBRAS NECESARIAS PARA LA ADECUACION Y DOTACION DEL EDIFICIO SAN MARTIN EN SUS DOS TORRES (NORTE Y SUR); UBICADAS EN LA CIUDAD DE BOGOTA; CON VIGENCIAS FUTURAS",
+    "valor": 56301035860.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "80101503",
+      "72121100",
+      "72121400",
+      "80101600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755858167",
+    "entidad": "GOBERNACION DEL MAGDALENA",
+    "nit_entidad": "800103920",
+    "descripcion": "MEJORAMIENTO DE LA VIA QUE COMUNICA EL MUNICIPIO DE PIVIJAY CON EL CORREGIMIENTO DE CANOAS EN EL DEPARTAMENTO DEL MAGDALENA",
+    "valor": 55499956471.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LP-018-2026 (Fase de Selección (Presentación de ofertas))",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289331&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1745381146",
+    "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE INFRAESTRUCTURA",
+    "nit_entidad": "890399011",
+    "descripcion": "REALIZAR LA CONSTRUCCION DEL PUENTE VEHICULAR CHIPICHAPE Y OBRAS COMPLEMENTARIAS DE ESPACIO PUBLICO Y REDES DE SERVICIOS; EN EL MARCO DE LA MEGAOBRA NO MG-12 DENOMINADA APERTURA DE LA CALLE 36 NORTE - PUENTE CHIPICHAPE",
+    "valor": 44812201742.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos de credito",
+    "unspsc": [
+      "72141107"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753341254",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "68000C1828 PRESTAR EL SERVICIO INTEGRAL DE CONECTIVIDAD SEGURA A NIVEL NACIONAL PARA LOS AEROPUERTOS Y SEDES DE LA ENTIDAD; MEDIANTE UNA RED DEFINIDA POR SOFTWARE (SD-WAN) Y SUS SERVICIOS CONEXOS VF",
+    "valor": 43867271515.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "1309 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "81101500",
+      "81101600",
+      "81111500",
+      "81111600",
+      "43221700",
+      "43222600"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755119196",
+    "entidad": "HOSPITAL MILITAR CENTRAL",
+    "nit_entidad": "830040256",
+    "descripcion": "PAA2026-UCLB-184 - SUMINISTRO DE ALIMENTACION PARA PACIENTES HOSPITALIZADOS Y MEDICOS RESIDENTES E INTERNOS DEL HOSPITAL MILITAR CENTRAL VF2027-2030 (CONTRATACION DIRECTA)",
+    "valor": 43552560000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "90101500",
+      "90101600",
+      "90101700"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      }
+    ],
+    "proceso_relacionado": "CD-040-2026-HOMIL",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319209&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754775819",
+    "entidad": "SISTEMA ESTRATEGICO DE TRANSPORTE PUBLICO DE IBAGUE S.A.S",
+    "nit_entidad": "901287299",
+    "descripcion": "SUMINISTRO; INSTALACION Y PUESTA EN MARCHA DEL SISTEMA DE RECAUDO CENTRALIZADO EN EL MARCO DEL SISTEMA ESTRATEGICO DE TRANSPORTE PUBLICO DE IBAGUE SAS",
+    "valor": 43424128887.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "270 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755857784",
+    "entidad": "GOBERNACION DEL MAGDALENA",
+    "nit_entidad": "800103920",
+    "descripcion": "CONSTRUCCION DEL NUEVO PUENTE VEHICULAR SOBRE EL RIO FUNDACION EN LA VIA QUE CONDUCE DEL MUNICIPIO DE ARACATACA AL MUNICIPIO DE FUNDACION EN EL DEPARTAMENTO DEL MAGDALENA - CDP 2632 CDP 1026 - 250235 REGALIAS",
+    "valor": 42638467313.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Regalias",
+    "unspsc": [
+      "72101500",
+      "72141107"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LP-016-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750807490",
+    "entidad": "DEPARTAMENTO DE CORDOBA",
+    "nit_entidad": "800103935",
+    "descripcion": "0695-AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE CORDOBA Y EL MUNICIPIO DE PUERTO LIBERTADOR PARA COFINANCIAR EL PROYECTO: CONSTRUCCION DE CORREDOR VIAL ESTRATEGICO EN LA SUBREGION DEL SAN JORGE EN EL DEPARTAMENTO DE CORDOBA; CON BPIN: 202600000025125",
+    "valor": 40000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753342452",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "65000C2008 REALIZAR EL MANTENIMIENTO; ACTUALIZACION TECNOLOGICA Y SOPORTE ESPECIALIZADO DE LOS SISTEMAS DE VIGILANCIA EL DORADO Y EL TABLAZO - VF",
+    "valor": 38018122598.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "360 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "46171600",
+      "25173100",
+      "25201600",
+      "41112900",
+      "41115200",
+      "43221700"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1739479532",
+    "entidad": "SECRETARIA DE EDUCACION DE CALI",
+    "nit_entidad": "890399011",
+    "descripcion": "EMPRESTITO - MEJORAMIENTO INTEGRAL DE LA INFRAESTRUCTURA EDUCATIVA OFICIAL EN SANTIAGO DE CALI EJECUTAR BAJO EL SISTEMA DE PRECIOS UNITARIOS FIJOS; SIN FORMULA DE REAJUSTE; LA CONSTRUCCION DE LAS OBRAS CORRESPONDIENTES DE LA IEO: REPUBLICA DE ARGENTINA SEDE PRINCIPAL REPUBLICA DE ARGENTINA SEDE POLICARPA SALAVARRIETA",
+    "valor": 37858422748.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72101500",
+      "72102900",
+      "72121400",
+      "72152600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "4143.010.32.1557-2026 (Fase de Selección (Presentación de ofertas))",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11202597&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1751493571",
+    "entidad": "FONDO UNICO DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES",
+    "nit_entidad": "8001316486",
+    "descripcion": "4430012 PRESTAR EL SERVICIO INTEGRAL DE DIAGNOSTICO; ORGANIZACION; DESCRIPCION; DIGITALIZACION INTELIGENTE; ADMINISTRACION; CUSTODIA Y SALVAGUARDA DE LOS ARCHIVOS DEL MINISTERIO/FONDO UNICO TIC Y DEL FONDO DOCUMENTAL PAR TELECOM; E IMPLEMENTAR EL SISTEMA INTELIGENTE DE PRESERVACION; CONOCIMIENTO Y ACCESO AL PATRIMONIO DOCUMENTAL DEL SECTOR TIC; CONFORME CON LOS LINEAMIENTOS DEL ARCHIVO GENERAL DE LA NACION",
+    "valor": 36911667871.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "78131800",
+      "78131600",
+      "81112000",
+      "81111500",
+      "81111700",
+      "81111800"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": "FTIC-SABP-001-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": "109"
+  },
+  {
+    "id": "MarketplaceCO1755491362",
+    "entidad": "GOBERNACIÓN DEL CAUCA",
+    "nit_entidad": "891580016",
+    "descripcion": "EL CONTRATISTA SE COMPROMETE CON EL DEPARTAMENTO DEL CAUCA - SECRETARIA DE EDUCACION Y CULTURA A PRESTAR EL SERVICIO DE ALIMENTACION ESCOLAR; PARA LOS NIÑOS; NIÑAS; ADOLESCENTES Y JOVENES REGISTRADOS; PRIORIZADOS Y FOCALIZADOS EN LA MATIRCULA SIMAT DE LAS INSTITUCIONES Y CENTROS EDUCATIVOS UBICADOS EN TERRITORIOS INDIGENAS O QUE ATIENDAN POBLACION MAYORITARIAMENTE INDIGENA DE LA ENTIDAD TERRITORIAL CERTIFICADA EN EDUCACION DEL DEPARTAMENTO DEL CAUCA; DE CONFORMIDAD CON LOS ESTUDIOS PREVIOS ELABORADOS POR LA ENTIDAD; LAS CONDICIONES TECNICAS; TIPOS Y MODALIDADES DEFINIDOS EN LOS LINEAMIENTOS TECNICOS ADMINISTRATIVOS PAE Y LAS RESOLUCIONES QUE LOS MODIFIQUEN; SUS DOCUMENTOS ANEXOS COMPLEMENTARIOS",
+    "valor": 36427603444.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "107 día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "50193000",
+      "50193001",
+      "50193002",
+      "85151501",
+      "85151605",
+      "90101501"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      },
+      {
+        "id": "eventos_logistica_viveres",
+        "name": "Eventos, Logística & Víveres"
+      }
+    ],
+    "proceso_relacionado": "DC-SED-CD-238-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9877588&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632148",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "INTERVENTORIA INTEGRAL PARA REALIZAR LA GESTION VIAL INTEGRAL; CONSERVACION; MANTENIMIENTO RUTINARIO Y PERIODICO; REHABILITACION Y OPERACION DE LA INFRAESTRUCTURA VIAL Y SUS ESTRUCTURAS ASOCIADAS; INCLUYENDO TUNELES; PUENTES Y VIADUCTOS; EN LOS CORREDORES ESTRATEGICOS CALARCA - CAJAMARCA (RUTA 4003A) Y ARMENIA - LA LINEA (RUTA 4003); A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; CON EL FIN DE PRESERVAR SUS CONDICIONES DE TRANSITABILIDAD; SEGURIDAD VIAL; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 35200000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONCURSO DE MERITOS ABIERTO",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755952235",
+    "entidad": "ASOCIACION FONDO MIXTO DE LA ORINOQUIA",
+    "nit_entidad": "901845818",
+    "descripcion": "MEJORAMIENTO INTEGRAL DE LA INFRAESTRUCTURA VIAL Y CONSTRUCCION DE OBRAS COMPLEMENTARIAS PARA EL FORTALECIMIENTO DE LA MOVILIDAD URBANA Y RURAL DEL MUNICIPIO DE AGUAZUL; DEPARTAMENTO DE CASANARE; IDENTIFICADO CON CODIGO BPIN 202600000028007",
+    "valor": 34135261880.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Regalias",
+    "unspsc": [
+      "72101500",
+      "72141000",
+      "72141002",
+      "72141100",
+      "72141103",
+      "72151501"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "AFMO-LP-009-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312716&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753342248",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "68000C2158 PRESTAR LOS SERVICIOS INTEGRADOS PARA LA GESTION; SOPORTE; MANTENIMIENTO Y OPERACION DE LA MESA DE SERVICIOS DE LA AERONAUTICA CIVIL (VF)",
+    "valor": 33967705416.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "1307 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "43231501",
+      "81111800",
+      "81112200",
+      "82121500",
+      "81112300"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1739297393",
+    "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - DEPARTAMENTO ADMINISTRATIVO DE CONTRATACION PUBLICA",
+    "nit_entidad": "890399011",
+    "descripcion": "CONTRATAR LA PRESTACION DEL SERVICIO DE ASEO INTEGRAL; MANTENIMIENTO INTEGRAL DE JARDINES; LAVADO Y DESINFECCION DE TANQUES DE ALMACENAMIENTO DE AGUA POTABLE Y DESINFECCION CON INSUMOS; PARA LOS BIENES INMUEBLES PROPIEDAD DEL DISTRITO DE SANTIAGO DE CALI Y DE AQUELLOS INMUEBLES EN DONDE SE PRESENTE LA NECESIDAD Y SE TENGA EL RECURSO QUE SE REQUIERE; ACORDE CON LOS REQUERIMIENTOS QUE SE PRETENDEN SATISFACER DURANTE LA EJECUCION DEL CONTRATO",
+    "valor": 33378476700.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "70111700",
+      "72154000",
+      "76101500",
+      "76111500"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      }
+    ],
+    "proceso_relacionado": "4135.010.32.1.263-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276565&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1739479530",
+    "entidad": "SECRETARIA DE EDUCACION DE CALI",
+    "nit_entidad": "890399011",
+    "descripcion": "EMPRESTITO_ MEJORAMIENTO INTEGRAL DE LA INFRAESTRUCTURA EDUCATIVA OFICIAL EN SANTIAGO DE CALI EJECUTAR BAJO EL SISTEMA DE PRECIOS UNITARIOS FIJOS; SIN FORMULA DE REAJUSTE; LOS AJUSTES DE LOS ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCION DE LAS OBRAS CORRESPONDIENTES A LA IEO UBICADA EN LA ZONA DE EXPANSION DE CALI - LOTE VIVERO",
+    "valor": 32964288066.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72101500",
+      "72102900",
+      "72121400",
+      "72152600"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "4143.010.32.1754-2026 (Fase de Selección (Presentación de ofertas))",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11204050&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754775815",
+    "entidad": "SISTEMA ESTRATEGICO DE TRANSPORTE PUBLICO DE IBAGUE S.A.S",
+    "nit_entidad": "901287299",
+    "descripcion": "OBRA AVENIDA FERROCARRIL",
+    "valor": 32034821875.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "180 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753341549",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "65000C2210 REALIZAR EL MANTENIMIENTO; ACTUALIZACION TECNOLOGICA Y SOPORTE ESPECIALIZADO DEL SISTEMA DE GESTION DE TRAFICO AEREO (ATM) DEL CENTRO DE CONTROL DE BOGOTA Y SUS COMPONENTES ASOCIADOS - VIGENCIAS FUTURAS",
+    "valor": 30774983537.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "540 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "43221700",
+      "43222600",
+      "52161523",
+      "72103300",
+      "72151600",
+      "81101700"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755886824",
+    "entidad": "ALCALDIA MUNICIPAL DE CHIA",
+    "nit_entidad": "899999172",
+    "descripcion": "INTERVENTORIA PARA REALIZAR LA CONSTRUCCION Y EL MEJORAMIENTO DE LOS TRAMOS VIALES URBANOS Y RURALES DEL MUNICIPIO DE CHIA INCLUIDAS LAS ACTIVIDADES Y OBRAS COMPLEMENTARIAS REQUERIDAS PARA SU FUNCIONAMIENTO",
+    "valor": 30000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "80101600",
+      "81101500"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755745662",
+    "entidad": "UNAD",
+    "nit_entidad": "860512780",
+    "descripcion": "ADQUIRIR E INSTALAR EQUIPOS DE LABORATORIO; HERRAMIENTAS; RECURSOS TECNOLOGICOS Y SIMULADORES Y SOFTWARE ORIENTADOS A FORTALECIMIENTO DE PRACTICAS EN LABORATORIOS DEL SISTEMA NACIONAL DE EDUCACION PERMANENTE (SINEP) Y SU OFERTA DE PROGRAMAS (PROGRAMA DE ALFABETIZACION; EDUCACION BASICA Y MEDIA A DISTANCIA PARA JOVENES Y ADULTOS ; ARTICULACION DE LA EDUCACION MEDIA CON LA EDUCACION SUPERIOR; EDUCACION PARA EL TRABAJO Y DESARROLLO HUMANO; PRE-SABER 3; 5; 9; PRE-SABER 11); SEGUN LAS ESPECIFICACIONES TECNICAS DEL ANEXO MATRIZ DE EQUIPOS DE LABORATORIO; HERRAMIENTAS; RECURSOS TECNOLOGICOS SINEP 2026",
+    "valor": 30000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "11121502",
+      "23261507",
+      "31151710",
+      "41111709",
+      "41111714",
+      "41123201"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      },
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1742525202",
+    "entidad": "UNIVERSIDAD DE LA GUAJIRA",
+    "nit_entidad": "892115029",
+    "descripcion": "CONSTRUCCION DE INFRAESTRUCTURA FISICA Y ESPACIOS COMPLEMENTARIOS EN LA UNIVERSIDAD DE LA GUAJIRA; SEDE RIOHACHA; DEPARTAMENTO DE LA GUAJIRA",
+    "valor": 28960509071.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "72102900",
+      "72103300",
+      "72121507",
+      "95111617",
+      "95121503",
+      "95122302"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "UG-OC-011-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10909770&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1742978262",
+    "entidad": "SECRETARIA DISTRITAL DE SEGURIDAD CONVIVENCIA Y JUSTICIA",
+    "nit_entidad": "899999061",
+    "descripcion": "11295-ADQUISICION DE VEHICULOS",
+    "valor": 28375000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "SELECCION ABREVIADA CON SUBASTA INVERSA",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "25101801"
+    ],
+    "sectores": [
+      {
+        "id": "vehiculos_maquinaria",
+        "name": "Vehículos & Maquinaria"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755858168",
+    "entidad": "GOBERNACION DEL MAGDALENA",
+    "nit_entidad": "800103920",
+    "descripcion": "MEJORAMIENTO DE LA VIA QUE COMUNICA AL MUNICIPIO DE SAN SEBASTIAN CON EL LIMITE CON EL CESAR EN EL DEPARTAMENTO DEL MAGDALENA",
+    "valor": 27815590700.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72121000",
+      "72121100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LP-018-2026 (Fase de Selección (Presentación de ofertas))",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289331&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754780355",
+    "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
+    "nit_entidad": "800093816",
+    "descripcion": "UTDI-135REALIZAR LA INTERVENTORIA A LA ADQUISICION DE LOS SERVICIOS; DE CONECTIVIDAD; TELECOMUNICACIONES E INTERNET PARA LA RAMA JUDICIAL A NIVEL NACIONAL",
+    "valor": 27803270075.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONCURSO DE MERITOS ABIERTO",
+    "duracion": "1323 día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "43231500",
+      "43232200",
+      "43232300"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753341396",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "67000C1513 REALIZAR EL MANTENIMIENTO PREVENTIVO CORRECTIVO; SOPORTE TECNICO Y ACTUALIZACION DE TODOS LOS SISTEMAS; SUBSISTEMAS INSTALACIONES DEL SIMULADOR THALES DEL CEA VF",
+    "valor": 27356022574.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA (CON OFERTAS)",
+    "duracion": "1290 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72151500",
+      "81111800",
+      "81111900",
+      "81112200",
+      "81112300"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1660054798",
+    "entidad": "UNIMAGDALENA",
+    "nit_entidad": "891780111",
+    "descripcion": "PLAN DE ACCION - EDIFICIO DE AULAS RIO MAGDALENA",
+    "valor": 26651452627.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "39121900",
+      "39122000",
+      "39122100",
+      "40101700",
+      "72121400"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "energia_solar_alumbrado",
+        "name": "Energía Solar & Alumbrado Público"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754775820",
+    "entidad": "SISTEMA ESTRATEGICO DE TRANSPORTE PUBLICO DE IBAGUE S.A.S",
+    "nit_entidad": "901287299",
+    "descripcion": "SUMINISTRO; INSTALACION Y PUESTA EN MARCHA DEL SISTEMA DE GESTION Y CONTROL DE FLOTA Y DEL SISTEMA DE INFORMACION AL USUARIO EN EL MARCO DEL SISTEMA ESTRATEGICO DE TRANSPORTE PUBLICO DE IBAGUE SAS",
+    "valor": 25175871113.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "270 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72103300",
+      "72141000",
+      "72141100",
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753341394",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "67000C1276 REALIZAR MANTENIMIENTO PREVENTIVO ; CORRECTIVO Y SOPORTE TECNICO DE TODOS LOS SISTEMAS; SUBSISTEMAS E INSTALACIONES DEL SIMULADOR INDRA DEL CEA TRAMITA VIGENCIAS FUTURAS",
+    "valor": 25100000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "1290 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72151500",
+      "81111800",
+      "81111900",
+      "81112200",
+      "81112300"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632144",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "INTERVENTORIA INTEGRAL PARA LA GESTION; OPERACION; REHABILITACION Y MANTENIMIENTO INTEGRAL DE LOS CORREDORES VIALES ESTRATEGICOS DE LA RUTA NACIONAL 50; EN LA TRANSVERSAL LAS ANIMAS - BOGOTA; EN EL TRAMO 5007; SECTOR PUENTE LUIS IGNACIO ANDRADE EN HONDA (VARIANTE HONDA - PUERTO BOGOTA) Y EN EL TRAMO 5008; SECTOR HONDA - VILLETA; ASI COMO EN LA TRANSVERSAL MEDELLIN - BOGOTA; EN EL TRAMO 5008B; EN LOS SECTORES EL KORAN - GUADUAS Y SAN MIGUEL - TUNEL 8; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 24812000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONCURSO DE MERITOS ABIERTO",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753341297",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "66000C1204 REALIZAR EL MANTENIMIENTO DE LA INFRAESTRUCTURA LADO AIRE DEL AEROPUERTO INTERNACIONAL ALFONSO BONILLA ARAGON QUE SIRVE A LA CIUDAD DE CALI (VF)",
+    "valor": 24806010263.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "540 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141100",
+      "72101500",
+      "72102900",
+      "72103300"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753342425",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "65000C1818 REALIZAR EL UPGRADE DE LOS RADARES METEOROLOGICOS WRM 200 DE LOS AEROPUERTOS DE SAN ANDRES; COROZAL Y LA ESTACION AERONAUTICA DE TABLAZO EN SUBACHOQUE - VF",
+    "valor": 24067282374.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "300 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "41114400",
+      "43231500",
+      "81111500",
+      "81151500",
+      "46171600"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753919673",
+    "entidad": "CORPORACIÓN AUTÓNOMA REGIONAL PARA LA DEFENSA DE LA MESETA DE BUCARAMANGA",
+    "nit_entidad": "890201573",
+    "descripcion": "CONSTRUCCION DE OBRAS DE MITIGACION DEL RIESGO PARA EL CONTROL DE LA EROSION EN ZONAS PRIORIZADAS DEL MUNICIPIO DE BUCARAMANGA; DEFINIDAS POR LA CDMB; COMO APOYO AL CUMPLIMIENTO DE ORDENES; ACCIONES JUDICIALES Y ACTUACIONES PREVENTIVAS DE LOS ORGANOS DE CONTROL RELACIONADAS CON LA GESTION DEL RIESGO RA-OBRA-01-26-02",
+    "valor": 23364257279.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141500",
+      "72151400",
+      "72152700",
+      "72153900",
+      "70131500"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LP-005-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11255573&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1745394249",
+    "entidad": "ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES",
+    "nit_entidad": "900336004",
+    "descripcion": "141 CONTRATAR EL SERVICIO FORTALECIMIENTO DEL ERP",
+    "valor": 23351492154.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL (CON OFERTAS)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "43231600"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755220978",
+    "entidad": "GOBERNACIÓN DE BOLÍVAR//",
+    "nit_entidad": "890480059",
+    "descripcion": "ESTUDIOS; DISEÑOS Y CONSTRUCCION DEL PUENTE LA BALSA EN EL MUNICIPIO DE TIQUISIO; DEPARTAMENTO DE BOLIVAR",
+    "valor": 20627998402.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos de credito",
+    "unspsc": [
+      "42192200",
+      "51101500",
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": "LIC-SI-016-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304475&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755857739",
+    "entidad": "GOBERNACION DEL MAGDALENA",
+    "nit_entidad": "800103920",
+    "descripcion": "CONSTRUCCION DE PAVIMENTO RIGIDO VIA JESUS DEL MONTE QUE COMUNICA CON LA CABECERA MUNICIPAL DE CERRO SAN ANTONIO; DEPARTAMENTO DEL MAGDALENA",
+    "valor": 19998938624.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72141000",
+      "72141100"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "LP-017-2026 (Fase de Selección (Presentación de ofertas))",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223824&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1742525201",
+    "entidad": "UNIVERSIDAD DE LA GUAJIRA",
+    "nit_entidad": "892115029",
+    "descripcion": "DOTACION DE EQUIPAMIENTO TECNOLOGICO PARA EL FORTALECIMIENTO DE LOS PROCESOS DE FORMACION EN LA UNIVERSIDAD DE LA GUAJIRA",
+    "valor": 19940596454.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "43211500",
+      "43211501",
+      "43211503",
+      "43211600",
+      "43211700",
+      "43212100"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      },
+      {
+        "id": "dotacion_mobiliario",
+        "name": "Dotación, Uniformes & Mobiliario"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753342233",
+    "entidad": "AEROCIVIL",
+    "nit_entidad": "899999059",
+    "descripcion": "66000C1203(NL) REALIZAR EL MANTENIMIENTO; CONSERVACION Y ACTUALIZACION DE LOS SISTEMAS DE ENERGIA; ELECTROMECANICOS Y COMPLEMENTARIOS DEL AEROPUERTO INTERNACIONAL ALFONSO BONILLA ARAGON (VF)",
+    "valor": 19612563868.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "540 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72151500",
+      "81101600",
+      "81101700"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1742525135",
+    "entidad": "UNIVERSIDAD DE LA GUAJIRA",
+    "nit_entidad": "892115029",
+    "descripcion": "CONSTRUCCION E INTERVENTORIA DE VIAS; PARQUEADERO Y CERRAMIENTO DE LA UNIVERSIDAD DE LA GUAJIRA SEDE RIOHACHA",
+    "valor": 19400000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "72141001",
+      "72152708",
+      "30191617"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "UG-OC-001-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9369228&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1747445245",
+    "entidad": "FONDO NACIONAL DEL AHORRO S.A.",
+    "nit_entidad": "899999284",
+    "descripcion": "48*PRESTACION DE SERVICIOS PARA EL MANEJO INTEGRAL DE LA MENSAJERIA INTERNA; EXTERNA Y DEMAS SERVICIOS CONEXOS PARA LA ADECUADA ADMINISTRACION DOCUMENTAL DEL FONDO NACIONAL DEL AHORRO SA",
+    "valor": 19000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL (CON OFERTAS)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "43232300",
+      "43233200",
+      "81111800",
+      "81111500"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1742525139",
+    "entidad": "UNIVERSIDAD DE LA GUAJIRA",
+    "nit_entidad": "892115029",
+    "descripcion": "AMPLIACION; MODERNIZACION Y EQUIPAMIENTO BLOQUE 1; 2 Y 3 DE LA UNIVERSIDAD DE LA GUAJIRA",
+    "valor": 18800000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION REGIMEN ESPECIAL",
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "72102900",
+      "72103300",
+      "56121300"
+    ],
+    "sectores": [
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      },
+      {
+        "id": "dotacion_mobiliario",
+        "name": "Dotación, Uniformes & Mobiliario"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755017854",
+    "entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+    "nit_entidad": "900958564",
+    "descripcion": "CONTRATAR EL SUMINISTRO DE MEDICAMENTOS REQUERIDOS PARA LA ATENCION DE LOS PACIENTES EN LAS UNIDADES DE PRESTACION DE SERVICIOS DE SALUD DE LAS SUBREDES INTEGRADAS DE SALUD; SUR ESE; NORTE ESE Y SUR OCCIDENTE ESE CONVENIO INTERADMINISTRATIVO 001-2025",
+    "valor": 17367000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "51101500",
+      "51101600",
+      "51101700",
+      "51101800",
+      "51101900",
+      "51102000"
+    ],
+    "sectores": [
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1738992621",
+    "entidad": "E.S.E HOSPITAL SAN RAFAEL DE PACHO",
+    "nit_entidad": "800099860",
+    "descripcion": "CONSTRUCCION Y SERVICIOS DE LA CONSTRUCCION",
+    "valor": 17263593285.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72121403"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "0669-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10776218&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754780357",
+    "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
+    "nit_entidad": "800093816",
+    "descripcion": "UTDI-137REALIZAR LA INTERVENTORIA INTEGRAL AL CONTRATO DE MESA DE SERVICIOS IMPLEMENTACION DEL MIST",
+    "valor": 17241938064.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONCURSO DE MERITOS ABIERTO",
+    "duracion": "1311 día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "43231500",
+      "43232200",
+      "43232300"
+    ],
+    "sectores": [
+      {
+        "id": "tecnologia",
+        "name": "Tecnología & Equipos de Cómputo"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1751319767",
+    "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA",
+    "nit_entidad": "890399011",
+    "descripcion": "PRESTAR EL SERVICIO DE ALIMENTACION PREPARADA; EMPACADA Y ENTREGADA INDIVIDUALMENTE EN SITIO; PARA LA POBLACION PRIVADA DE LA LIBERTAD - PPL; QUE SE ENCUENTRAN EN LOS CENTROS DE DETENCION TRANSITORIA DEL DISTRITO ESPECIAL DE SANTIAGO DE CALI",
+    "valor": 16981421760.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA",
+    "duracion": "114 día(s)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "50192700",
+      "78131800",
+      "90101500",
+      "90101600",
+      "90101700",
+      "90101800"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      },
+      {
+        "id": "eventos_logistica_viveres",
+        "name": "Eventos, Logística & Víveres"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1750632142",
+    "entidad": "INVIAS",
+    "nit_entidad": "800215807",
+    "descripcion": "INTERVENTORIA INTEGRAL PARA EL MANTENIMIENTO; REHABILITACION Y ATENCION DE EMERGENCIAS DEL CORREDOR VIAL ESTRATEGICO DUITAMA - PAMPLONA; A CARGO DEL INSTITUTO NACIONAL DE VIAS - INVIAS; PARA GARANTIZAR SUS CONDICIONES DE TRANSITABILIDAD; FUNCIONALIDAD Y CONECTIVIDAD REGIONAL; EN EL MARCO DE LA ESTRATEGIA PATRIA MILAGRO",
+    "valor": 16800000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONCURSO DE MERITOS ABIERTO",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "81101500",
+      "81102200"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754718322",
+    "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
+    "nit_entidad": "800093816",
+    "descripcion": "UA-029PRESTAR EL SERVICIO INTEGRAL DE ASEO Y CAFETERIA Y MANTENIMIENTO BASICO EN LAS SEDES DONDE FUNCIONAN LAS ALTAS CORTES (CONSTITUCIONAL; CONSEJO DE ESTADO; CORTE SUPREMA DE JUSTICIA); EL CONSEJO SUPERIOR DE LA JUDICATURA; COMISION NACIONAL DE DISCIPLINA JUDICIAL Y LA DIRECCION EJECUTIVA DE ADMINISTRACION JUDICIAL; INCLUIDOS INSUMOS; ELEMENTOS MAQUINARIA Y SERVICIOS ESPECIALES",
+    "valor": 16778703432.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "día(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "90101700",
+      "95121503",
+      "47131700",
+      "47131800",
+      "76111500",
+      "76111504"
+    ],
+    "sectores": [
+      {
+        "id": "alimentacion_escolar",
+        "name": "Alimentación Escolar (PAE)"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1754901149",
+    "entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+    "nit_entidad": "900258711",
+    "descripcion": "CONSTRUCCION DEL MULTICAMPUS UNIVERSITARIO DEL MUNICIPIO DE LA MESA; DEPARTAMENTO DE CUNDINAMARCA",
+    "valor": 16133443059.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "72121400",
+      "72101500"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "ICCU-LP-087-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": "102"
+  },
+  {
+    "id": "MarketplaceCO1756035021",
+    "entidad": "INSTITUTO DISTRITAL DE GESTIÓN DE RIESGOS Y CAMBIO CLIMÁTICO - IDIGER",
+    "nit_entidad": "800154275",
+    "descripcion": "MANEJO DE EMERGENCIAS-ATENCION; INTEGRAL; OPORTUNA; EFICIENTE Y EFICAZ DE LAS SITUACIONES DE EMERGENCIA; CALAMIDAD O DESASTRE - 20% CUOTA 2026",
+    "valor": 15891577302.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "20121421",
+      "31162800",
+      "46161700",
+      "46181500",
+      "47101500",
+      "47131500"
+    ],
+    "sectores": [
+      {
+        "id": "agua_saneamiento",
+        "name": "Agua Potable & Saneamiento"
+      },
+      {
+        "id": "horeca_industrial",
+        "name": "HORECA & Maquinaria Gastronómica"
+      },
+      {
+        "id": "dotacion_mobiliario",
+        "name": "Dotación, Uniformes & Mobiliario"
+      },
+      {
+        "id": "eventos_logistica_viveres",
+        "name": "Eventos, Logística & Víveres"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1702064633",
+    "entidad": "ALCALDÍA DE CHIRIGUANÁ - CESAR",
+    "nit_entidad": "800096585",
+    "descripcion": "MEJORAMIENTO DE LA VIA TERCIERIAS Y/O RURALES",
+    "valor": 15831610000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": null,
+    "unspsc": [
+      "72141103"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1657469571",
+    "entidad": "ESE HOSPITAL MANUEL URIBE ANGEL",
+    "nit_entidad": "890906347",
+    "descripcion": "MATERIAL MEDICO QUIRURGICO",
+    "valor": 15700000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "42121500",
+      "42121600",
+      "42121700",
+      "42121800",
+      "42131500",
+      "42131600"
+    ],
+    "sectores": [
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1752926269",
+    "entidad": "EMPRESA DE INNOVACIÓN LUZ Y CONECTIVIDAD DE COTA SOCIEDAD POR ACCIONES SIMPLIFICADA DE ECONOMÍA MIXTA",
+    "nit_entidad": "9019521112",
+    "descripcion": "EXPANSION ;OPERACION Y MANTENIMIENTO DE LA PRESTACION DEL SERVICIO DE ALUMBRADO PUBLICO EN EL MUNICIPIO DE COTA; CUNDINAMARCA",
+    "valor": 15087911237.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "39111603",
+      "39111611",
+      "39111616"
+    ],
+    "sectores": [
+      {
+        "id": "energia_solar_alumbrado",
+        "name": "Energía Solar & Alumbrado Público"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1667965837",
+    "entidad": "MUNICIPIO DE ZARAGOZA",
+    "nit_entidad": "890981150",
+    "descripcion": "CONSTRUCCION; ADECUACUACION; MANTENIMIENTO; MEJORAMIENTO DE ESCENARIOS DEPORTIVOS URBANOS Y RURALES DEL MUNICIPIO DE ZARAGOZA",
+    "valor": 15000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Sistema General de Participaciones",
+    "unspsc": [
+      "72121400",
+      "72103300"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755745823",
+    "entidad": "CORPORACIÓN AUTÓNOMA REGIONAL PARA LA DEFENSA DE LA MESETA DE BUCARAMANGA",
+    "nit_entidad": "890201573",
+    "descripcion": "FORTALECIMIENTO DE LA GESTION INTEGRAL DEL RECURSO HIDRICO (GIRH) PARA LOGRAR SEGURIDAD HIDRICA; MEDIANTE EL DESARROLLO DE ESTRATEGIAS DE GOBERNANZA PARA LA PLANIFICACION Y GESTION INTEGRAL DEL RECURSO HIDRICO EN LA UNIDAD HIDROGRAFICA SUBSIGUIENTE (UHS) DE LA QUEBRADA LA ANGULA; LA ESTIMACION DE LA HUELLA HIDRICA Y LA MEDICION DE LOS IMPACTOS AMBIENTALES ASOCIADOS AL USO DEL AGUA EN LA UHS DEL RIO TONA; ASI COMO LA PROMOCION DE LA SOSTENIBILIDAD TERRITORIAL Y LA SEGURIDAD HIDRICA EN LAS UNIDADES HIDROGRAFICAS SUBSIGUIENTES DE LA QUEBRADA LA ANGULA Y DE LOS RIOS TONA; FRIO; SUCIO; EL PLAYON Y MANCO EN JURISDICCION DE LA CORPORACION AUTONOMA REGIONAL PARA LA DEFENSA DE LA MESETA DE BUCARAMANGA (CDMB)RA-CONSULTORIA-01-26-02",
+    "valor": 14699997053.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "77101600",
+      "77101500",
+      "77101700",
+      "81101500",
+      "80101600",
+      "77121700"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1753446410",
+    "entidad": "MUNICIPIO DE LOS PATIOS",
+    "nit_entidad": "800044113",
+    "descripcion": "LINEA 116: OPTIMIZACION DEL SISTEMA DE ACUEDUCTO PARA LA VEREDA COROZAL; DEL MUNICIPIO DE LOS PATIOS ETAPA I",
+    "valor": 14262660458.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "81101500"
+    ],
+    "sectores": [
+      {
+        "id": "interventoria_consultoria",
+        "name": "Interventoría & Consultoría"
+      }
+    ],
+    "proceso_relacionado": null,
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1751319735",
+    "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - SECRETARIA DE SEGURIDAD Y JUSTICIA",
+    "nit_entidad": "890399011",
+    "descripcion": "CONTRATAR A TODO COSTO MEDIANTE EL SISTEMA DE PRECIOS UNITARIOS FIJOS SIN FORMULA DE REAJUSTE; LAS ADECUACIONES DE INFRAESTRUCTURA DE LAS UNIDADES POLICIALES DEL BLOQUE 2 QUE SIRVEN A LA POLICIA METROPOLITANA DE SANTIAGO DE CALI DE ACUERDO CON LA FICHA BP-26005500",
+    "valor": 14182625868.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "LICITACION PUBLICA (OBRA PUBLICA)",
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos de credito",
+    "unspsc": [
+      "30161500",
+      "72101500",
+      "72102900",
+      "72151900"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "4161.010.32.1.2445.2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305544&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755018051",
+    "entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+    "nit_entidad": "900958564",
+    "descripcion": "ADQUISICION Y REPOSICION DE LA DOTACION BIOMEDICA DE LA TORRE 1 DE LA UNIDAD DE SERVICIOS DE SALUD MEISSEN DE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR ESE; INCLUYENDO EL SUMINISTRO; TRANSPORTE; INSTALACION; CONFIGURACION; PRUEBAS DE FUNCIONAMIENTO; PUESTA EN OPERACION; CAPACITACION AL PERSONAL TECNICO Y ASISTENCIAL; GARANTIA Y DEMAS ACTIVIDADES NECESARIAS PARA LA ENTREGA Y RECIBO A SATISFACCION DE LOS EQUIPOS BIOMEDICOS; DE CONFORMIDAD CON LAS ESPECIFICACIONES TECNICAS Y CONDICIONES ESTABLECIDAS EN LOS DOCUMENTOS DEL PROCESO",
+    "valor": 14033066689.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": null,
+    "duracion": "Mes(es)",
+    "origen_recursos": "Recursos propios",
+    "unspsc": [
+      "42201800",
+      "42171800",
+      "42172100",
+      "42203700",
+      "42181900",
+      "42271500"
+    ],
+    "sectores": [
+      {
+        "id": "salud_insumos",
+        "name": "Salud: Insumos & Equipos Médicos"
+      }
+    ],
+    "proceso_relacionado": "CP 006-2026",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10691230&isFromPublicArea=True&isModal=true&asPopupView=true",
+    "version_paa": null
+  },
+  {
+    "id": "MarketplaceCO1755944193",
+    "entidad": "INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES",
+    "nit_entidad": "800150861",
+    "descripcion": "276 - PRESTAR LOS SERVICIOS DE ASISTENCIA TECNICA INTEGRAL Y LA ADMINISTRACION DE RECURSOS PARA LA CONSTRUCCION; INTERVENTORIA Y ACTIVIDADES COMPLEMENTARIAS DE LA SEDE DE LA SECCIONAL DE QUIBDO CHOCO DEL INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES",
+    "valor": 14000000000.0,
+    "mes_esperado": 12,
+    "anio": 2026,
+    "modalidad": "CONTRATACION DIRECTA",
+    "duracion": "Año(s)",
+    "origen_recursos": "Presupuesto de entidad nacional",
+    "unspsc": [
+      "72121100",
+      "72121500"
+    ],
+    "sectores": [
+      {
+        "id": "obra_civil_general",
+        "name": "Construcción & Obra Civil General"
+      },
+      {
+        "id": "acero_metalmecanica",
+        "name": "Acero & Metalmecánica"
+      }
+    ],
+    "proceso_relacionado": "CD-FINDETER CHOCO",
+    "url_proceso": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index?currentLanguage=es-CO&Page=login&Country=CO&SkinName=CCE",
+    "version_paa": null
+  }
+]
